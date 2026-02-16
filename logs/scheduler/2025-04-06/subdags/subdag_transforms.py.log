@@ -1,0 +1,200 @@
+[2025-04-06T17:09:55.056+0000] {processor.py:154} INFO - Started process (PID=8349) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:09:55.057+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:09:55.057+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:09:55.057+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:09:55.068+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:09:55.094+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.042 seconds
+[2025-04-06T17:10:25.313+0000] {processor.py:154} INFO - Started process (PID=8411) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:10:25.315+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:10:25.316+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:10:25.316+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:10:25.326+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:10:25.351+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.042 seconds
+[2025-04-06T17:10:55.758+0000] {processor.py:154} INFO - Started process (PID=8482) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:10:55.759+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:10:55.760+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:10:55.760+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:10:55.772+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:10:55.798+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.045 seconds
+[2025-04-06T17:11:25.849+0000] {processor.py:154} INFO - Started process (PID=8543) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:11:25.851+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:11:25.852+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:11:25.852+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:11:25.863+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:11:25.891+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.046 seconds
+[2025-04-06T17:11:56.060+0000] {processor.py:154} INFO - Started process (PID=8614) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:11:56.061+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:11:56.062+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:11:56.062+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:11:56.074+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:11:56.108+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.052 seconds
+[2025-04-06T17:12:26.949+0000] {processor.py:154} INFO - Started process (PID=8683) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:12:26.950+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:12:26.952+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:12:26.952+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:12:26.962+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:12:26.985+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.040 seconds
+[2025-04-06T17:12:57.703+0000] {processor.py:154} INFO - Started process (PID=8744) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:12:57.704+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:12:57.706+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:12:57.705+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:12:57.716+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:12:57.741+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.043 seconds
+[2025-04-06T17:13:27.981+0000] {processor.py:154} INFO - Started process (PID=8815) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:13:27.982+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:13:27.983+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:13:27.983+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:13:27.993+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:13:28.017+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.041 seconds
+[2025-04-06T17:13:58.213+0000] {processor.py:154} INFO - Started process (PID=8877) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:13:58.214+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:13:58.215+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:13:58.215+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:13:58.226+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:13:58.257+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.051 seconds
+[2025-04-06T17:14:28.675+0000] {processor.py:154} INFO - Started process (PID=8945) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:14:28.678+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:14:28.679+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:14:28.679+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:14:28.694+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:14:28.724+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.054 seconds
+[2025-04-06T17:14:58.759+0000] {processor.py:154} INFO - Started process (PID=9010) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:14:58.761+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:14:58.762+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:14:58.762+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:14:58.784+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:14:58.823+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.069 seconds
+[2025-04-06T17:15:29.342+0000] {processor.py:154} INFO - Started process (PID=9074) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:15:29.347+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:15:29.351+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:15:29.349+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:15:29.372+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:15:29.410+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.076 seconds
+[2025-04-06T17:15:59.968+0000] {processor.py:154} INFO - Started process (PID=9147) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:15:59.972+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:15:59.974+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:15:59.974+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:15:59.999+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:16:00.052+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.090 seconds
+[2025-04-06T17:16:30.677+0000] {processor.py:154} INFO - Started process (PID=9211) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:16:30.678+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:16:30.680+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:16:30.680+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:16:30.695+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:16:30.723+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.050 seconds
+[2025-04-06T17:17:00.949+0000] {processor.py:154} INFO - Started process (PID=9284) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:17:00.950+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:17:00.952+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:00.952+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:17:00.963+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:17:00.996+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.052 seconds
+[2025-04-06T17:17:31.144+0000] {processor.py:154} INFO - Started process (PID=9349) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:17:31.148+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:17:31.150+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:31.150+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:17:31.174+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:17:31.207+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.070 seconds
+[2025-04-06T17:18:01.747+0000] {processor.py:154} INFO - Started process (PID=9413) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:18:01.749+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:18:01.750+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:18:01.750+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:18:01.766+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:18:01.796+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.055 seconds
+[2025-04-06T17:18:32.707+0000] {processor.py:154} INFO - Started process (PID=9484) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:18:32.709+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:18:32.710+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:18:32.710+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:18:32.724+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:18:32.762+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.061 seconds
+[2025-04-06T17:19:02.799+0000] {processor.py:154} INFO - Started process (PID=9546) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:19:02.802+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:19:02.807+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:02.806+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:19:02.818+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:19:02.849+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.056 seconds
+[2025-04-06T17:19:33.036+0000] {processor.py:154} INFO - Started process (PID=9619) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:19:33.037+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:19:33.039+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:33.038+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:19:33.048+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:19:33.071+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.039 seconds
+[2025-04-06T17:20:03.387+0000] {processor.py:154} INFO - Started process (PID=9684) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:20:03.389+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:20:03.390+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:03.390+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:20:03.400+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:20:03.423+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.043 seconds
+[2025-04-06T17:20:33.790+0000] {processor.py:154} INFO - Started process (PID=9758) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:20:33.791+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:20:33.792+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:33.792+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:20:33.803+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:20:33.831+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.046 seconds
+[2025-04-06T17:21:03.870+0000] {processor.py:154} INFO - Started process (PID=9824) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:21:03.873+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:21:03.874+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:03.874+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:21:03.883+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:21:03.905+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.041 seconds
+[2025-04-06T17:21:34.640+0000] {processor.py:154} INFO - Started process (PID=9899) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:21:34.641+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:21:34.642+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:34.642+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:21:34.650+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:21:34.672+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.036 seconds
+[2025-04-06T17:22:04.728+0000] {processor.py:154} INFO - Started process (PID=9972) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:22:04.729+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:22:04.730+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:04.730+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:22:04.743+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:22:04.775+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.051 seconds
+[2025-04-06T17:22:35.027+0000] {processor.py:154} INFO - Started process (PID=10038) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:22:35.029+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:22:35.030+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:35.030+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:22:35.044+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:22:35.068+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.045 seconds
+[2025-04-06T17:23:05.805+0000] {processor.py:154} INFO - Started process (PID=10113) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:23:05.807+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:23:05.808+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:23:05.808+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:23:05.819+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:23:05.845+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.044 seconds
+[2025-04-06T17:23:36.496+0000] {processor.py:154} INFO - Started process (PID=10179) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:23:36.498+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:23:36.500+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:23:36.500+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:23:36.526+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:23:36.554+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.063 seconds
+[2025-04-06T17:24:07.128+0000] {processor.py:154} INFO - Started process (PID=10252) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:24:07.130+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:24:07.131+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:07.131+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:24:07.141+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:24:07.165+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.042 seconds
+[2025-04-06T17:24:37.419+0000] {processor.py:154} INFO - Started process (PID=10318) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:24:37.420+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:24:37.422+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:37.422+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:24:37.436+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:24:37.464+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.052 seconds
+[2025-04-06T17:25:07.707+0000] {processor.py:154} INFO - Started process (PID=10393) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:25:07.708+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:25:07.710+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:07.710+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:25:07.719+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:25:07.745+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.044 seconds
+[2025-04-06T17:25:38.144+0000] {processor.py:154} INFO - Started process (PID=10466) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:25:38.146+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:25:38.147+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:38.147+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:25:38.158+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:25:38.186+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.047 seconds
+[2025-04-06T17:26:08.362+0000] {processor.py:154} INFO - Started process (PID=10533) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:26:08.364+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:26:08.367+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:08.367+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:26:08.384+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:26:08.427+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.073 seconds
+[2025-04-06T17:26:38.931+0000] {processor.py:154} INFO - Started process (PID=10597) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:26:38.935+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:26:38.939+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:38.938+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:26:38.965+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:26:39.049+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.127 seconds
+[2025-04-06T17:27:09.803+0000] {processor.py:154} INFO - Started process (PID=10670) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:27:09.805+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:27:09.806+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:09.806+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:27:09.818+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:27:09.844+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.046 seconds
+[2025-04-06T17:27:40.168+0000] {processor.py:154} INFO - Started process (PID=10736) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:27:40.169+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:27:40.170+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:40.170+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:27:40.187+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:27:40.213+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.050 seconds
+[2025-04-06T17:28:10.871+0000] {processor.py:154} INFO - Started process (PID=10811) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:28:10.873+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:28:10.880+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:10.879+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:28:10.896+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:28:10.932+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.068 seconds
+[2025-04-06T17:28:41.628+0000] {processor.py:154} INFO - Started process (PID=10877) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:28:41.629+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:28:41.630+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:41.630+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:28:41.645+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:28:41.672+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.049 seconds
+[2025-04-06T17:29:11.812+0000] {processor.py:154} INFO - Started process (PID=10952) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:29:11.814+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:29:11.815+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:11.815+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:29:11.826+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:29:11.857+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.051 seconds
+[2025-04-06T17:29:42.023+0000] {processor.py:154} INFO - Started process (PID=11015) to work on /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:29:42.024+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/subdags/subdag_transforms.py for tasks to queue
+[2025-04-06T17:29:42.026+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:42.025+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:29:42.039+0000] {processor.py:768} WARNING - No viable dags retrieved from /opt/airflow/dags/subdags/subdag_transforms.py
+[2025-04-06T17:29:42.065+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/subdags/subdag_transforms.py took 0.046 seconds

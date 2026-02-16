@@ -1,0 +1,25 @@
+[2025-04-07T07:06:51.904+0000] {taskinstance.py:1165} INFO - Dependencies all met for <TaskInstance: xcom_dag.branch manual__2025-04-07T07:06:49.596717+00:00 [queued]>
+[2025-04-07T07:06:51.954+0000] {taskinstance.py:1165} INFO - Dependencies all met for <TaskInstance: xcom_dag.branch manual__2025-04-07T07:06:49.596717+00:00 [queued]>
+[2025-04-07T07:06:51.955+0000] {taskinstance.py:1362} INFO - 
+--------------------------------------------------------------------------------
+[2025-04-07T07:06:51.956+0000] {taskinstance.py:1363} INFO - Starting attempt 1 of 1
+[2025-04-07T07:06:51.956+0000] {taskinstance.py:1364} INFO - 
+--------------------------------------------------------------------------------
+[2025-04-07T07:06:52.039+0000] {taskinstance.py:1383} INFO - Executing <Task(BranchPythonOperator): branch> on 2025-04-07 07:06:49.596717+00:00
+[2025-04-07T07:06:52.138+0000] {standard_task_runner.py:55} INFO - Started process 96 to run task
+[2025-04-07T07:06:52.176+0000] {standard_task_runner.py:82} INFO - Running: ['***', 'tasks', 'run', 'xcom_dag', 'branch', 'manual__2025-04-07T07:06:49.596717+00:00', '--job-id', '30', '--raw', '--subdir', 'DAGS_FOLDER/xcom_dag.py', '--cfg-path', '/tmp/tmpf2nh8u4e']
+[2025-04-07T07:06:52.200+0000] {standard_task_runner.py:83} INFO - Job 30: Subtask branch
+[2025-04-07T07:06:52.452+0000] {task_command.py:376} INFO - Running <TaskInstance: xcom_dag.branch manual__2025-04-07T07:06:49.596717+00:00 [running]> on host 02ec815cc69e
+[2025-04-07T07:06:52.574+0000] {taskinstance.py:1592} INFO - Exporting the following env vars:
+AIRFLOW_CTX_DAG_OWNER=***
+AIRFLOW_CTX_DAG_ID=xcom_dag
+AIRFLOW_CTX_TASK_ID=branch
+AIRFLOW_CTX_EXECUTION_DATE=2025-04-07T07:06:49.596717+00:00
+AIRFLOW_CTX_TRY_NUMBER=1
+AIRFLOW_CTX_DAG_RUN_ID=manual__2025-04-07T07:06:49.596717+00:00
+[2025-04-07T07:06:52.595+0000] {python.py:177} INFO - Done. Returned value was: t3
+[2025-04-07T07:06:52.596+0000] {skipmixin.py:155} INFO - Following branch t3
+[2025-04-07T07:06:52.597+0000] {skipmixin.py:190} INFO - Skipping tasks ['t2']
+[2025-04-07T07:06:52.682+0000] {taskinstance.py:1406} INFO - Marking task as SUCCESS. dag_id=xcom_dag, task_id=branch, execution_date=20250407T070649, start_date=20250407T070651, end_date=20250407T070652
+[2025-04-07T07:06:52.721+0000] {local_task_job.py:164} INFO - Task exited with return code 0
+[2025-04-07T07:06:52.766+0000] {local_task_job.py:273} INFO - 1 downstream tasks scheduled from follow-on schedule check

@@ -1,0 +1,273 @@
+[2025-04-07T07:06:13.334+0000] {processor.py:154} INFO - Started process (PID=83) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:06:13.337+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:06:13.339+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:06:13.338+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:06:13.421+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:06:13.809+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:06:13.794+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:06:14.367+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:06:14.367+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:06:14.468+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 1.147 seconds
+[2025-04-07T07:06:45.027+0000] {processor.py:154} INFO - Started process (PID=159) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:06:45.029+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:06:45.031+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:06:45.031+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:06:45.082+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:06:45.161+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:06:45.161+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:06:45.199+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:06:45.199+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:06:45.229+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.209 seconds
+[2025-04-07T07:07:15.514+0000] {processor.py:154} INFO - Started process (PID=238) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:07:15.517+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:07:15.519+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:07:15.518+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:07:15.564+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:07:15.626+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:07:15.626+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:07:15.671+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:07:15.671+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:07:15.710+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.203 seconds
+[2025-04-07T07:07:46.417+0000] {processor.py:154} INFO - Started process (PID=313) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:07:46.418+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:07:46.420+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:07:46.419+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:07:46.456+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:07:46.515+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:07:46.514+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:07:46.547+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:07:46.547+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:07:46.579+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.168 seconds
+[2025-04-07T07:08:16.941+0000] {processor.py:154} INFO - Started process (PID=379) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:08:16.943+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:08:16.945+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:08:16.945+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:08:16.983+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:08:17.052+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:08:17.052+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:08:17.087+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:08:17.086+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:08:17.119+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.183 seconds
+[2025-04-07T07:08:47.753+0000] {processor.py:154} INFO - Started process (PID=454) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:08:47.754+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:08:47.757+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:08:47.757+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:08:47.796+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:08:47.866+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:08:47.865+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:08:47.907+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:08:47.907+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:08:47.947+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.199 seconds
+[2025-04-07T07:09:19.453+0000] {processor.py:154} INFO - Started process (PID=520) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:09:19.457+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:09:19.460+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:09:19.459+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:09:19.551+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:09:19.688+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:09:19.687+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:09:19.790+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:09:19.789+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:09:19.865+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.420 seconds
+[2025-04-07T07:09:50.011+0000] {processor.py:154} INFO - Started process (PID=594) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:09:50.015+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:09:50.017+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:09:50.017+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:09:50.114+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:09:50.216+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:09:50.215+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:09:50.277+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:09:50.277+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:09:50.324+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.324 seconds
+[2025-04-07T07:10:20.771+0000] {processor.py:154} INFO - Started process (PID=661) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:10:20.773+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:10:20.775+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:10:20.774+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:10:20.836+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:10:20.999+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:10:20.999+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:10:21.086+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:10:21.085+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:10:21.142+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.376 seconds
+[2025-04-07T07:10:51.579+0000] {processor.py:154} INFO - Started process (PID=736) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:10:51.583+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:10:51.585+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:10:51.584+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:10:51.648+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:10:51.724+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:10:51.724+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:10:51.775+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:10:51.775+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:10:51.819+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.249 seconds
+[2025-04-07T07:11:22.142+0000] {processor.py:154} INFO - Started process (PID=802) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:11:22.144+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:11:22.146+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:11:22.145+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:11:22.188+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:11:22.255+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:11:22.255+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:11:22.296+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:11:22.296+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:11:22.333+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.195 seconds
+[2025-04-07T07:11:53.252+0000] {processor.py:154} INFO - Started process (PID=877) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:11:53.254+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:11:53.255+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:11:53.255+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:11:53.291+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:11:53.347+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:11:53.346+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:11:53.381+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:11:53.381+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:11:53.411+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.163 seconds
+[2025-04-07T07:12:23.496+0000] {processor.py:154} INFO - Started process (PID=941) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:12:23.498+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:12:23.499+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:12:23.499+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:12:23.550+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:12:23.639+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:12:23.639+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:12:23.710+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:12:23.709+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:12:23.764+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.275 seconds
+[2025-04-07T07:12:54.152+0000] {processor.py:154} INFO - Started process (PID=1016) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:12:54.154+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:12:54.155+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:12:54.155+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:12:54.220+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:12:54.309+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:12:54.308+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:12:54.363+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:12:54.362+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:12:54.405+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.258 seconds
+[2025-04-07T07:13:24.814+0000] {processor.py:154} INFO - Started process (PID=1082) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:13:24.816+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:13:24.817+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:13:24.817+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:13:24.865+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:13:24.961+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:13:24.961+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:13:24.999+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:13:24.999+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:13:25.030+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.223 seconds
+[2025-04-07T07:13:55.623+0000] {processor.py:154} INFO - Started process (PID=1157) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:13:55.627+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:13:55.629+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:13:55.629+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:13:55.691+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:13:55.773+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:13:55.773+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:13:55.828+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:13:55.827+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:13:55.875+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.259 seconds
+[2025-04-07T07:14:25.905+0000] {processor.py:154} INFO - Started process (PID=1223) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:14:25.906+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:14:25.908+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:14:25.908+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:14:25.943+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:14:26.005+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:14:26.004+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:14:26.037+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:14:26.037+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:14:26.069+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.169 seconds
+[2025-04-07T07:14:56.176+0000] {processor.py:154} INFO - Started process (PID=1298) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:14:56.177+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:14:56.179+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:14:56.178+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:14:56.216+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:14:56.277+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:14:56.276+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:14:56.308+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:14:56.307+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:14:56.334+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.163 seconds
+[2025-04-07T07:15:26.909+0000] {processor.py:154} INFO - Started process (PID=1373) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:15:26.912+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:15:26.913+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:15:26.913+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:15:26.952+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:15:27.021+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:15:27.020+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:15:27.060+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:15:27.060+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:15:27.091+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.188 seconds
+[2025-04-07T07:15:57.729+0000] {processor.py:154} INFO - Started process (PID=1439) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:15:57.732+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:15:57.734+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:15:57.734+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:15:57.820+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:15:57.924+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:15:57.924+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:15:57.989+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:15:57.989+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:15:58.132+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.408 seconds
+[2025-04-07T07:16:28.184+0000] {processor.py:154} INFO - Started process (PID=1514) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:16:28.185+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:16:28.187+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:16:28.186+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:16:28.220+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:16:28.278+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:16:28.278+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:16:28.307+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:16:28.307+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:16:28.333+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.152 seconds
+[2025-04-07T07:16:58.954+0000] {processor.py:154} INFO - Started process (PID=1580) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:16:58.956+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:16:58.957+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:16:58.957+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:16:58.994+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:16:59.055+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:16:59.054+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:16:59.088+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:16:59.088+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:16:59.117+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.167 seconds
+[2025-04-07T07:17:29.639+0000] {processor.py:154} INFO - Started process (PID=1655) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:17:29.641+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:17:29.647+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:17:29.646+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:17:29.683+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:17:29.739+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:17:29.739+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:17:29.772+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:17:29.771+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:17:29.798+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.163 seconds
+[2025-04-07T07:18:00.054+0000] {processor.py:154} INFO - Started process (PID=1728) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:18:00.056+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:18:00.057+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:18:00.057+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:18:00.098+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:18:00.161+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:18:00.161+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:18:00.193+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:18:00.192+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:18:00.220+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.172 seconds
+[2025-04-07T07:18:31.081+0000] {processor.py:154} INFO - Started process (PID=1796) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:18:31.082+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:18:31.084+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:18:31.084+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:18:31.126+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:18:31.193+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:18:31.193+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:18:31.228+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:18:31.228+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:18:31.262+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.185 seconds
+[2025-04-07T07:19:01.811+0000] {processor.py:154} INFO - Started process (PID=1871) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:19:01.813+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:19:01.815+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:19:01.815+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:19:01.861+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:19:01.962+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:19:01.961+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:19:02.014+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:19:02.014+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:19:02.054+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.248 seconds
+[2025-04-07T07:19:32.234+0000] {processor.py:154} INFO - Started process (PID=1937) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:19:32.236+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:19:32.238+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:19:32.238+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:19:32.304+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:19:32.393+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:19:32.392+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:19:32.439+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:19:32.438+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:19:32.471+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.243 seconds
+[2025-04-07T07:20:03.315+0000] {processor.py:154} INFO - Started process (PID=2012) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:20:03.317+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:20:03.318+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:20:03.318+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:20:03.372+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:20:03.453+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:20:03.452+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:20:03.487+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:20:03.487+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:20:03.535+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.225 seconds
+[2025-04-07T07:20:33.925+0000] {processor.py:154} INFO - Started process (PID=2078) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:20:33.928+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:20:33.931+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:20:33.930+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:20:33.972+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:20:34.034+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:20:34.034+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:20:34.067+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:20:34.067+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:20:34.100+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.180 seconds
+[2025-04-07T07:21:04.777+0000] {processor.py:154} INFO - Started process (PID=2153) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:21:04.778+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:21:04.780+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:21:04.780+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:21:04.839+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:21:05.064+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:21:05.063+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:21:05.261+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:21:05.261+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:21:05.315+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.542 seconds
+[2025-04-07T07:21:35.523+0000] {processor.py:154} INFO - Started process (PID=2218) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:21:35.525+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:21:35.527+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:21:35.527+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:21:35.576+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:21:35.632+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:21:35.631+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:21:35.667+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:21:35.667+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:21:35.693+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.175 seconds
+[2025-04-07T07:22:06.101+0000] {processor.py:154} INFO - Started process (PID=2293) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:22:06.102+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:22:06.104+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:22:06.103+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:22:06.163+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:22:06.242+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:22:06.242+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:22:06.285+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:22:06.284+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:22:06.322+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.228 seconds
+[2025-04-07T07:22:36.797+0000] {processor.py:154} INFO - Started process (PID=2359) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:22:36.800+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:22:36.801+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:22:36.801+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:22:36.840+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:22:36.902+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:22:36.902+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:22:36.941+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:22:36.940+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:22:36.975+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.184 seconds
+[2025-04-07T07:23:07.442+0000] {processor.py:154} INFO - Started process (PID=2434) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:23:07.444+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:23:07.445+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:23:07.445+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:23:07.503+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:23:07.577+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:23:07.577+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:23:07.624+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:23:07.624+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:23:07.662+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.225 seconds
+[2025-04-07T07:23:38.125+0000] {processor.py:154} INFO - Started process (PID=2499) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:23:38.126+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:23:38.128+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:23:38.127+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:23:38.196+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:23:38.310+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:23:38.309+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:23:38.417+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:23:38.416+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:23:38.475+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.355 seconds
+[2025-04-07T07:24:09.526+0000] {processor.py:154} INFO - Started process (PID=2574) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:24:09.529+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:24:09.531+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:24:09.531+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:24:09.579+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:24:09.648+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:24:09.648+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:24:09.686+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:24:09.686+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:24:09.724+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.208 seconds
+[2025-04-07T07:24:39.812+0000] {processor.py:154} INFO - Started process (PID=2640) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:24:39.815+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:24:39.817+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:24:39.817+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:24:39.887+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:24:39.971+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:24:39.971+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:24:40.034+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:24:40.034+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:24:40.087+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.281 seconds
+[2025-04-07T07:25:10.633+0000] {processor.py:154} INFO - Started process (PID=2715) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:25:10.639+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:25:10.646+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:25:10.645+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:25:10.711+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:25:10.789+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:25:10.789+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:25:10.842+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:25:10.842+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:25:10.906+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.289 seconds
+[2025-04-07T07:25:41.087+0000] {processor.py:154} INFO - Started process (PID=2781) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:25:41.090+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py for tasks to queue
+[2025-04-07T07:25:41.093+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:25:41.092+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:25:41.225+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_kubernetes_executor']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py
+[2025-04-07T07:25:41.411+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:25:41.410+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-07T07:25:41.472+0000] {logging_mixin.py:120} INFO - [2025-04-07T07:25:41.472+0000] {dag.py:3340} INFO - Setting next_dagrun for example_kubernetes_executor to None, run_after=None
+[2025-04-07T07:25:41.516+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_kubernetes_executor.py took 0.435 seconds

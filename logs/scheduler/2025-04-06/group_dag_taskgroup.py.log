@@ -1,0 +1,232 @@
+[2025-04-06T17:14:55.821+0000] {processor.py:154} INFO - Started process (PID=9003) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:14:55.823+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:14:55.825+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:14:55.824+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:14:55.893+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:14:56.085+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:14:56.085+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:14:56.154+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:14:56.154+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:14:56.211+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.396 seconds
+[2025-04-06T17:15:26.491+0000] {processor.py:154} INFO - Started process (PID=9069) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:15:26.493+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:15:26.495+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:15:26.495+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:15:26.564+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:15:26.816+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:15:26.815+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:15:26.893+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:15:26.893+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:15:26.948+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.464 seconds
+[2025-04-06T17:15:57.466+0000] {processor.py:154} INFO - Started process (PID=9133) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:15:57.468+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:15:57.469+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:15:57.469+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:15:57.540+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:15:57.625+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:15:57.625+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:15:57.704+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:15:57.703+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:15:57.765+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.304 seconds
+[2025-04-06T17:16:28.196+0000] {processor.py:154} INFO - Started process (PID=9206) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:16:28.197+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:16:28.199+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:16:28.199+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:16:28.249+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:16:28.300+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:16:28.300+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:16:28.373+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:16:28.373+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:16:28.422+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.233 seconds
+[2025-04-06T17:16:58.760+0000] {processor.py:154} INFO - Started process (PID=9266) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:16:58.761+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:16:58.764+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:16:58.763+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:16:58.807+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:16:59.018+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:16:59.017+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:16:59.072+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:16:59.072+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:16:59.112+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.359 seconds
+[2025-04-06T17:17:03.493+0000] {processor.py:154} INFO - Started process (PID=9286) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:17:03.495+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:17:03.496+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:03.496+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:17:03.547+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_task_group']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:17:03.749+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:03.749+0000] {manager.py:507} INFO - Created Permission View: can edit on DAG:group_dag_task_group
+[2025-04-06T17:17:03.766+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:03.765+0000] {manager.py:507} INFO - Created Permission View: can delete on DAG:group_dag_task_group
+[2025-04-06T17:17:03.779+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:03.778+0000] {manager.py:507} INFO - Created Permission View: can read on DAG:group_dag_task_group
+[2025-04-06T17:17:03.779+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:03.779+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:17:03.799+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:03.799+0000] {dag.py:2606} INFO - Creating ORM DAG for group_dag_task_group
+[2025-04-06T17:17:03.816+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:03.816+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_task_group to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:17:03.850+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.361 seconds
+[2025-04-06T17:17:05.898+0000] {processor.py:154} INFO - Started process (PID=9287) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:17:05.900+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:17:05.902+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:05.901+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:17:05.950+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:17:06.167+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:06.167+0000] {manager.py:507} INFO - Created Permission View: can edit on DAG:group_dag_taskgroup
+[2025-04-06T17:17:06.189+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:06.189+0000] {manager.py:507} INFO - Created Permission View: can delete on DAG:group_dag_taskgroup
+[2025-04-06T17:17:06.205+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:06.205+0000] {manager.py:507} INFO - Created Permission View: can read on DAG:group_dag_taskgroup
+[2025-04-06T17:17:06.206+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:06.206+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:17:06.233+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:06.232+0000] {dag.py:2606} INFO - Creating ORM DAG for group_dag_taskgroup
+[2025-04-06T17:17:06.255+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:06.254+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:17:06.296+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.403 seconds
+[2025-04-06T17:17:36.524+0000] {processor.py:154} INFO - Started process (PID=9352) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:17:36.531+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:17:36.534+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:36.534+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:17:36.667+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:17:36.800+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:36.799+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:17:36.886+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:17:36.886+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:17:36.928+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.417 seconds
+[2025-04-06T17:18:07.021+0000] {processor.py:154} INFO - Started process (PID=9425) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:18:07.023+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:18:07.024+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:18:07.024+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:18:07.066+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:18:07.143+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:18:07.143+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:18:07.178+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:18:07.178+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:18:07.210+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.194 seconds
+[2025-04-06T17:18:37.579+0000] {processor.py:154} INFO - Started process (PID=9490) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:18:37.613+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:18:37.614+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:18:37.614+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:18:37.666+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:18:37.775+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:18:37.774+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:18:38.015+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:18:38.014+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:18:38.106+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.537 seconds
+[2025-04-06T17:19:08.367+0000] {processor.py:154} INFO - Started process (PID=9563) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:19:08.369+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:19:08.370+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:08.370+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:19:08.412+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:19:08.480+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:08.479+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:19:08.519+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:08.518+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:19:08.549+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.189 seconds
+[2025-04-06T17:19:38.836+0000] {processor.py:154} INFO - Started process (PID=9628) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:19:38.838+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:19:38.839+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:38.839+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:19:38.872+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:19:38.929+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:38.929+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:19:38.968+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:38.968+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:19:39.011+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.186 seconds
+[2025-04-06T17:20:09.324+0000] {processor.py:154} INFO - Started process (PID=9703) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:20:09.325+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:20:09.326+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:09.326+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:20:09.358+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:20:09.409+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:09.409+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:20:09.442+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:09.442+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:20:09.471+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.152 seconds
+[2025-04-06T17:20:39.735+0000] {processor.py:154} INFO - Started process (PID=9775) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:20:39.736+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:20:39.739+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:39.739+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:20:39.781+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:20:39.841+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:39.841+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:20:39.882+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:39.881+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:20:39.910+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.181 seconds
+[2025-04-06T17:21:10.004+0000] {processor.py:154} INFO - Started process (PID=9843) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:21:10.005+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:21:10.006+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:10.006+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:21:10.037+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:21:10.088+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:10.088+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:21:10.121+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:10.120+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:21:10.155+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.157 seconds
+[2025-04-06T17:21:40.402+0000] {processor.py:154} INFO - Started process (PID=9917) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:21:40.404+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:21:40.405+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:40.405+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:21:40.451+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:21:40.511+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:40.511+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:21:40.546+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:40.546+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:21:40.575+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.180 seconds
+[2025-04-06T17:22:11.207+0000] {processor.py:154} INFO - Started process (PID=9983) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:22:11.209+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:22:11.210+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:11.210+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:22:11.259+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:22:11.351+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:11.351+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:22:11.405+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:11.405+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:22:11.452+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.250 seconds
+[2025-04-06T17:22:41.788+0000] {processor.py:154} INFO - Started process (PID=10058) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:22:41.789+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:22:41.790+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:41.790+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:22:41.832+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:22:41.887+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:41.887+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:22:41.931+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:41.931+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:22:41.964+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.182 seconds
+[2025-04-06T17:23:12.990+0000] {processor.py:154} INFO - Started process (PID=10133) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:23:12.992+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:23:12.994+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:23:12.993+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:23:13.050+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:23:13.163+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:23:13.163+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:23:13.303+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:23:13.303+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:23:13.390+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.409 seconds
+[2025-04-06T17:23:43.845+0000] {processor.py:154} INFO - Started process (PID=10198) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:23:43.847+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:23:43.850+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:23:43.849+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:23:43.889+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:23:43.952+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:23:43.952+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:23:43.989+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:23:43.989+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:23:44.021+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.180 seconds
+[2025-04-06T17:24:14.591+0000] {processor.py:154} INFO - Started process (PID=10272) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:24:14.593+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:24:14.595+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:14.595+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:24:14.651+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:24:14.735+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:14.735+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:24:14.782+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:14.782+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:24:14.816+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.232 seconds
+[2025-04-06T17:24:45.750+0000] {processor.py:154} INFO - Started process (PID=10338) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:24:45.751+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:24:45.754+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:45.753+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:24:45.798+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:24:45.863+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:45.862+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:24:45.904+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:45.904+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:24:45.939+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.195 seconds
+[2025-04-06T17:25:16.820+0000] {processor.py:154} INFO - Started process (PID=10413) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:25:16.821+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:25:16.825+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:16.824+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:25:16.864+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:25:16.933+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:16.933+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:25:16.994+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:16.994+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:25:17.032+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.217 seconds
+[2025-04-06T17:25:47.298+0000] {processor.py:154} INFO - Started process (PID=10479) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:25:47.299+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:25:47.300+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:47.300+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:25:47.341+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:25:47.426+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:47.426+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:25:47.556+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:47.556+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:25:47.670+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.377 seconds
+[2025-04-06T17:26:17.710+0000] {processor.py:154} INFO - Started process (PID=10551) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:26:17.711+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:26:17.713+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:17.713+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:26:17.769+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:26:17.885+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:17.885+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:26:17.975+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:17.974+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:26:18.033+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.329 seconds
+[2025-04-06T17:26:48.131+0000] {processor.py:154} INFO - Started process (PID=10616) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:26:48.133+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:26:48.135+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:48.134+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:26:48.185+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:26:48.260+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:48.260+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:26:48.296+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:48.295+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:26:48.327+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.202 seconds
+[2025-04-06T17:27:18.506+0000] {processor.py:154} INFO - Started process (PID=10680) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:27:18.507+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:27:18.510+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:18.510+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:27:18.567+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:27:18.632+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:18.632+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:27:18.669+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:18.668+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:27:18.702+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.201 seconds
+[2025-04-06T17:27:48.733+0000] {processor.py:154} INFO - Started process (PID=10752) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:27:48.735+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:27:48.737+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:48.737+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:27:48.781+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:27:48.843+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:48.842+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:27:48.879+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:48.879+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:27:48.911+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.183 seconds
+[2025-04-06T17:28:19.574+0000] {processor.py:154} INFO - Started process (PID=10818) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:28:19.575+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:28:19.577+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:19.576+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:28:19.622+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:28:19.696+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:19.696+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:28:19.748+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:19.748+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:28:19.828+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.259 seconds
+[2025-04-06T17:28:50.175+0000] {processor.py:154} INFO - Started process (PID=10893) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:28:50.177+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:28:50.179+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:50.179+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:28:50.235+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:28:50.323+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:50.323+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:28:50.388+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:50.387+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:28:50.454+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.286 seconds
+[2025-04-06T17:29:20.943+0000] {processor.py:154} INFO - Started process (PID=10959) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:29:20.944+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:29:20.945+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:20.945+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:29:20.992+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:29:21.062+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:21.062+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:29:21.110+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:21.110+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:29:21.160+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.222 seconds
+[2025-04-06T17:29:51.775+0000] {processor.py:154} INFO - Started process (PID=11033) to work on /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:29:51.776+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/group_dag_taskgroup.py for tasks to queue
+[2025-04-06T17:29:51.777+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:51.777+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:29:51.818+0000] {processor.py:766} INFO - DAG(s) dict_keys(['group_dag_taskgroup']) retrieved from /opt/airflow/dags/group_dag_taskgroup.py
+[2025-04-06T17:29:51.873+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:51.872+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:29:51.907+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:51.907+0000] {dag.py:3340} INFO - Setting next_dagrun for group_dag_taskgroup to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:29:51.938+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/group_dag_taskgroup.py took 0.167 seconds

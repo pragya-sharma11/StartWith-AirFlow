@@ -1,0 +1,144 @@
+[2025-04-06T17:19:56.403+0000] {processor.py:154} INFO - Started process (PID=9671) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:19:56.404+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:19:56.406+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:56.406+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:19:56.450+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:19:56.702+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:56.702+0000] {manager.py:507} INFO - Created Permission View: can edit on DAG:xcom_dag
+[2025-04-06T17:19:56.721+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:56.721+0000] {manager.py:507} INFO - Created Permission View: can delete on DAG:xcom_dag
+[2025-04-06T17:19:56.735+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:56.735+0000] {manager.py:507} INFO - Created Permission View: can read on DAG:xcom_dag
+[2025-04-06T17:19:56.736+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:56.735+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:19:56.753+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:56.752+0000] {dag.py:2606} INFO - Creating ORM DAG for xcom_dag
+[2025-04-06T17:19:56.767+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:19:56.767+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:19:56.795+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.398 seconds
+[2025-04-06T17:20:26.868+0000] {processor.py:154} INFO - Started process (PID=9736) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:20:26.870+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:20:26.871+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:26.871+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:20:26.903+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:20:26.959+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:26.959+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:20:26.995+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:26.994+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:20:27.027+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.165 seconds
+[2025-04-06T17:20:57.995+0000] {processor.py:154} INFO - Started process (PID=9811) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:20:57.997+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:20:57.998+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:57.998+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:20:58.040+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:20:58.107+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:58.107+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:20:58.160+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:20:58.160+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:20:58.197+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.207 seconds
+[2025-04-06T17:21:28.326+0000] {processor.py:154} INFO - Started process (PID=9886) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:21:28.328+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:21:28.330+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:28.330+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:21:28.362+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:21:28.421+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:28.420+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:21:28.455+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:28.455+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:21:28.486+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.166 seconds
+[2025-04-06T17:21:58.741+0000] {processor.py:154} INFO - Started process (PID=9952) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:21:58.742+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:21:58.743+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:58.743+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:21:58.780+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:21:58.848+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:58.847+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:21:58.894+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:21:58.894+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:21:58.935+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.199 seconds
+[2025-04-06T17:22:29.256+0000] {processor.py:154} INFO - Started process (PID=10027) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:22:29.257+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:22:29.259+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:29.259+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:22:29.304+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:22:29.360+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:29.360+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:22:29.397+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:29.397+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:22:29.429+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.179 seconds
+[2025-04-06T17:22:59.699+0000] {processor.py:154} INFO - Started process (PID=10093) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:22:59.701+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:22:59.703+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:59.703+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:22:59.778+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:22:59.850+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:59.850+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:22:59.895+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:22:59.894+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:22:59.928+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.239 seconds
+[2025-04-06T17:23:30.168+0000] {processor.py:154} INFO - Started process (PID=10168) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:23:30.169+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:23:30.171+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:23:30.170+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:23:30.207+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:23:30.278+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:23:30.278+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:23:30.316+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:23:30.316+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:23:30.354+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.191 seconds
+[2025-04-06T17:24:00.781+0000] {processor.py:154} INFO - Started process (PID=10232) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:24:00.782+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:24:00.784+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:00.784+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:24:00.826+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:24:00.892+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:00.892+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:24:00.938+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:00.938+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:24:00.974+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.197 seconds
+[2025-04-06T17:24:31.077+0000] {processor.py:154} INFO - Started process (PID=10307) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:24:31.079+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:24:31.080+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:31.080+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:24:31.114+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:24:31.182+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:31.182+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:24:31.225+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:24:31.225+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:24:31.261+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.189 seconds
+[2025-04-06T17:25:01.378+0000] {processor.py:154} INFO - Started process (PID=10373) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:25:01.382+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:25:01.384+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:01.384+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:25:01.422+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:25:01.497+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:01.497+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:25:01.582+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:01.582+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:25:01.627+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.256 seconds
+[2025-04-06T17:25:31.909+0000] {processor.py:154} INFO - Started process (PID=10448) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:25:31.911+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:25:31.912+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:31.911+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:25:31.952+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:25:32.018+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:32.018+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:25:32.059+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:25:32.058+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:25:32.095+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.192 seconds
+[2025-04-06T17:26:02.488+0000] {processor.py:154} INFO - Started process (PID=10514) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:26:02.490+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:26:02.492+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:02.491+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:26:02.656+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:26:02.807+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:02.807+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:26:02.903+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:02.902+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:26:02.969+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.489 seconds
+[2025-04-06T17:26:31.346+0000] {processor.py:154} INFO - Started process (PID=10581) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:26:31.348+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:26:31.351+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:31.351+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:26:31.438+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:26:31.572+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:31.571+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:26:31.663+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:26:31.663+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:26:31.732+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.400 seconds
+[2025-04-06T17:27:01.813+0000] {processor.py:154} INFO - Started process (PID=10646) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:27:01.815+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:27:01.817+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:01.816+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:27:01.852+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:27:01.916+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:01.916+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:27:01.975+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:01.975+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:27:02.017+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.208 seconds
+[2025-04-06T17:27:32.103+0000] {processor.py:154} INFO - Started process (PID=10711) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:27:32.105+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:27:32.106+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:32.106+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:27:32.142+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:27:32.221+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:32.221+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:27:32.297+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:27:32.297+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:27:32.336+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.237 seconds
+[2025-04-06T17:28:02.381+0000] {processor.py:154} INFO - Started process (PID=10786) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:28:02.384+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:28:02.386+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:02.386+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:28:02.421+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:28:02.486+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:02.485+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:28:02.528+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:02.527+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:28:02.560+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.186 seconds
+[2025-04-06T17:28:33.172+0000] {processor.py:154} INFO - Started process (PID=10850) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:28:33.174+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:28:33.175+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:33.175+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:28:33.211+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:28:33.270+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:33.270+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:28:33.308+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:28:33.308+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:28:33.338+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.172 seconds
+[2025-04-06T17:29:04.009+0000] {processor.py:154} INFO - Started process (PID=10925) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:29:04.010+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:29:04.012+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:04.012+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:29:04.051+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:29:04.122+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:04.121+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:29:04.163+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:04.162+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:29:04.204+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.205 seconds
+[2025-04-06T17:29:34.372+0000] {processor.py:154} INFO - Started process (PID=10991) to work on /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:29:34.374+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/xcom_dag.py for tasks to queue
+[2025-04-06T17:29:34.375+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:34.375+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:29:34.404+0000] {processor.py:766} INFO - DAG(s) dict_keys(['xcom_dag']) retrieved from /opt/airflow/dags/xcom_dag.py
+[2025-04-06T17:29:34.460+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:34.460+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-04-06T17:29:34.500+0000] {logging_mixin.py:120} INFO - [2025-04-06T17:29:34.500+0000] {dag.py:3340} INFO - Setting next_dagrun for xcom_dag to 2025-04-05T00:00:00+00:00, run_after=2025-04-06T00:00:00+00:00
+[2025-04-06T17:29:34.533+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/xcom_dag.py took 0.168 seconds

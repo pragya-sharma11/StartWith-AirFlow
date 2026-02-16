@@ -1,0 +1,26 @@
+[2025-04-07T10:53:20.375+0000] {taskinstance.py:1165} INFO - Dependencies all met for <TaskInstance: elastic_dag.print_es_info manual__2025-04-07T10:53:13.702293+00:00 [queued]>
+[2025-04-07T10:53:20.412+0000] {taskinstance.py:1165} INFO - Dependencies all met for <TaskInstance: elastic_dag.print_es_info manual__2025-04-07T10:53:13.702293+00:00 [queued]>
+[2025-04-07T10:53:20.413+0000] {taskinstance.py:1362} INFO - 
+--------------------------------------------------------------------------------
+[2025-04-07T10:53:20.414+0000] {taskinstance.py:1363} INFO - Starting attempt 1 of 1
+[2025-04-07T10:53:20.415+0000] {taskinstance.py:1364} INFO - 
+--------------------------------------------------------------------------------
+[2025-04-07T10:53:20.455+0000] {taskinstance.py:1383} INFO - Executing <Task(PythonOperator): print_es_info> on 2025-04-07 10:53:13.702293+00:00
+[2025-04-07T10:53:20.612+0000] {standard_task_runner.py:55} INFO - Started process 9136 to run task
+[2025-04-07T10:53:20.621+0000] {standard_task_runner.py:82} INFO - Running: ['***', 'tasks', 'run', 'elastic_dag', 'print_es_info', 'manual__2025-04-07T10:53:13.702293+00:00', '--job-id', '42', '--raw', '--subdir', 'DAGS_FOLDER/elastic_dag.py', '--cfg-path', '/tmp/tmpvds29gms']
+[2025-04-07T10:53:20.626+0000] {standard_task_runner.py:83} INFO - Job 42: Subtask print_es_info
+[2025-04-07T10:53:20.756+0000] {task_command.py:376} INFO - Running <TaskInstance: elastic_dag.print_es_info manual__2025-04-07T10:53:13.702293+00:00 [running]> on host 44c120c31ae6
+[2025-04-07T10:53:20.936+0000] {taskinstance.py:1592} INFO - Exporting the following env vars:
+AIRFLOW_CTX_DAG_OWNER=***
+AIRFLOW_CTX_DAG_ID=elastic_dag
+AIRFLOW_CTX_TASK_ID=print_es_info
+AIRFLOW_CTX_EXECUTION_DATE=2025-04-07T10:53:13.702293+00:00
+AIRFLOW_CTX_TRY_NUMBER=1
+AIRFLOW_CTX_DAG_RUN_ID=manual__2025-04-07T10:53:13.702293+00:00
+[2025-04-07T10:53:20.966+0000] {base.py:71} INFO - Using connection ID 'elastic_default' for task execution.
+[2025-04-07T10:53:22.445+0000] {base.py:271} INFO - GET http://elastic:9200/ [status:200 request:1.466s]
+[2025-04-07T10:53:22.446+0000] {logging_mixin.py:120} INFO - {'name': '3887652bce38', 'cluster_name': 'docker-cluster', 'cluster_uuid': 'BrJ-qfu_S7ukbRCO7ws4tQ', 'version': {'number': '8.3.3', 'build_flavor': 'default', 'build_type': 'docker', 'build_hash': '801fed82df74dbe537f89b71b098ccaff88d2c56', 'build_date': '2022-07-23T19:30:09.227964828Z', 'build_snapshot': False, 'lucene_version': '9.2.0', 'minimum_wire_compatibility_version': '7.17.0', 'minimum_index_compatibility_version': '7.0.0'}, 'tagline': 'You Know, for Search'}
+[2025-04-07T10:53:22.447+0000] {python.py:177} INFO - Done. Returned value was: None
+[2025-04-07T10:53:22.471+0000] {taskinstance.py:1406} INFO - Marking task as SUCCESS. dag_id=elastic_dag, task_id=print_es_info, execution_date=20250407T105313, start_date=20250407T105320, end_date=20250407T105322
+[2025-04-07T10:53:22.601+0000] {local_task_job.py:164} INFO - Task exited with return code 0
+[2025-04-07T10:53:22.683+0000] {local_task_job.py:273} INFO - 0 downstream tasks scheduled from follow-on schedule check
